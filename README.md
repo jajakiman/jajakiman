@@ -18,8 +18,6 @@
 - 💻 **Full-Stack** — Next.js, TypeScript, Laravel, Node.js, PostgreSQL, Prisma & Supabase.
 - 🧪 **Software QA** — former QA Intern; E2E, integration, API & unit testing with Playwright, Cypress, Selenium, Vitest & Postman.
 - 🔐 **Cybersecurity** — application security, auth/RBAC hardening, Linux/Nginx & Docker deployments.
-- 🧑‍🏫 **Practicum Assistant** — Information System Security & Operating Systems.
-- 🎮 **Esports & Campus** — competitive university esports & campus marketing/tech initiatives.
 - ⚡ Motto — **`detail is everything`**.
 
 ---
@@ -276,32 +274,25 @@
 
 ---
 
-<h2 align="center">🌐 Experience & Community</h2>
+<h2 align="center">💼 Experience</h2>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Telkom%20University-Practicum%20Assistant-B91C1C?style=for-the-badge" alt="Telkom University Practicum Assistant" />
-  &nbsp;
   <img src="https://img.shields.io/badge/Role-QA%20Intern-0969DA?style=for-the-badge" alt="QA Intern" />
   &nbsp;
-  <img src="https://img.shields.io/badge/Campus-Esports%20%26%20Marketing-2EA44F?style=for-the-badge" alt="University Esports & Marketing" />
+  <img src="https://img.shields.io/badge/Role-Full--Stack%20Developer-2EA44F?style=for-the-badge" alt="Full-Stack Developer" />
 </p>
 
 <table width="100%">
   <tr>
-    <td width="33%" align="center" valign="top">
-      <h3>🔐</h3>
-      <b>Practicum Assistant</b>
-      <p>Information System Security &amp; Operating Systems lab mentoring, grading &amp; troubleshooting.</p>
-    </td>
-    <td width="33%" align="center" valign="top">
+    <td width="50%" align="center" valign="top">
       <h3>🧪</h3>
       <b>Quality Assurance Intern</b>
       <p>Test planning, regression cycles, bug triage in Jira &amp; automated E2E/API testing.</p>
     </td>
-    <td width="33%" align="center" valign="top">
-      <h3>🎮</h3>
-      <b>Esports &amp; Campus Initiatives</b>
-      <p>Competitive university esports, EISD software projects &amp; campus marketing operations.</p>
+    <td width="50%" align="center" valign="top">
+      <h3>💻</h3>
+      <b>Project Lead &amp; Full-Stack Developer</b>
+      <p>Architecture, schema design, automated testing &amp; production deployments.</p>
     </td>
   </tr>
 </table>
