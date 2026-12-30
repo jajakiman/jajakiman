@@ -1,15 +1,310 @@
-# About Me:
-I am an Information Systems student at Telkom University with experience in full-stack development, software quality assurance, and infrastructure security. I build web applications while paying close attention to testing, reliability, and application security. My background includes working as a Quality Assurance Intern, assisting Information System Security and Operating Systems practicums, contributing to marketing activities, and competing in university esports. These experiences have shaped how I collaborate, solve problems, and approach software from development to delivery.
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=32&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&height=70&lines=Hi!+I'm+jajakiman+%F0%9F%91%8B" alt="Hey I'm Zaky Ryanali" />
+</p>
 
+<h3 align="center">
+  <em>✏️ A one-line intro about you.</em>
+</h3>
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/zakyryan/) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:zakyryan0@gmail.com) 
+<p align="center">
+  <img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Developer Banner" width="100%" />
+</p>
 
-# 💻 Tech Stack:
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Bash Script](https://img.shields.io/badge/bash_script-%23121011.svg?style=for-the-badge&logo=gnu-bash&logoColor=white) ![PowerShell](https://img.shields.io/badge/PowerShell-%235391FE.svg?style=for-the-badge&logo=powershell&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Windows Terminal](https://img.shields.io/badge/Windows%20Terminal-%234D4D4D.svg?style=for-the-badge&logo=windows-terminal&logoColor=white) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![GraphQL](https://img.shields.io/badge/-GraphQL-E10098?style=for-the-badge&logo=graphql&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=Cloudflare&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase) ![Render](https://img.shields.io/badge/Render-%46E3B7.svg?style=for-the-badge&logo=render&logoColor=white) ![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white) ![Django](https://img.shields.io/badge/django-%23092E20.svg?style=for-the-badge&logo=django&logoColor=white) ![Filament](https://img.shields.io/badge/Filament-FFAA00?style=for-the-badge&logoColor=%23000000) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) ![Flask](https://img.shields.io/badge/flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white) ![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=for-the-badge&logo=npm&logoColor=white) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![Laravel](https://img.shields.io/badge/laravel-%23FF2D20.svg?style=for-the-badge&logo=laravel&logoColor=white) ![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white) ![Vue.js](https://img.shields.io/badge/vue.js-%2335495e.svg?style=for-the-badge&logo=vuedotjs&logoColor=%234FC08D) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![Code-Igniter](https://img.shields.io/badge/CodeIgniter-%23EF4223.svg?style=for-the-badge&logo=codeIgniter&logoColor=white) ![Apache](https://img.shields.io/badge/apache-%23D42029.svg?style=for-the-badge&logo=apache&logoColor=white) ![Nginx](https://img.shields.io/badge/nginx-%23009639.svg?style=for-the-badge&logo=nginx&logoColor=white) ![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/github%20actions-%232671E5.svg?style=for-the-badge&logo=githubactions&logoColor=white) ![Cypress](https://img.shields.io/badge/-cypress-%23E5E5E5?style=for-the-badge&logo=cypress&logoColor=058a5e) ![Playwright](https://img.shields.io/badge/-playwright-%232EAD33?style=for-the-badge&logo=playwright&logoColor=white) ![Selenium](https://img.shields.io/badge/-selenium-%43B02A?style=for-the-badge&logo=selenium&logoColor=white) ![Vitest](https://img.shields.io/badge/-Vitest-252529?style=for-the-badge&logo=vitest&logoColor=FCC72B) ![Jira](https://img.shields.io/badge/jira-%230A0FFF.svg?style=for-the-badge&logo=jira&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![Notion](https://img.shields.io/badge/Notion-%23000000.svg?style=for-the-badge&logo=notion&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=jajakiman&theme=yeblu&hide_border=false&include_all_commits=true&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user=jajakiman&theme=yeblu&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=jajakiman&theme=yeblu&hide_border=false&include_all_commits=true&count_private=false&layout=compact)
+---
 
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=gruvbox)
+<h2 align="center">📌 About Me</h2>
+
+- 🎓 <em>✏️ A sentence about you and what you do.</em>
+- 🌐 <em>✏️ A sentence about you and what you do.</em>
+- 💻 <em>✏️ A sentence about you and what you do.</em>
+- 🎨 <em>✏️ A sentence about you and what you do.</em>
+- 🧠 <em>✏️ A sentence about you and what you do.</em>
+- 🚀 <em>✏️ A sentence about you and what you do.</em>
+- 🛠️ <em>✏️ A sentence about you and what you do.</em>
+
+---
+
+<h2 align="center">🎯 What I Do</h2>
+
+<table>
+  <tr>
+    <td width="33%" align="center">
+      <h3>💻</h3>
+      <b>Full-Stack Development</b>
+      <p><em>✏️ Say this in your own words.</em></p>
+    </td>
+    <td width="33%" align="center">
+      <h3>🤖</h3>
+      <b>AI Integration</b>
+      <p><em>✏️ Say this in your own words.</em></p>
+    </td>
+    <td width="33%" align="center">
+      <h3>🎨</h3>
+      <b>UI/UX Design</b>
+      <p><em>✏️ Say this in your own words.</em></p>
+    </td>
+  </tr>
+</table>
+
+---
+
+<h2 align="center">📊 GitHub Stats & Overview</h2>
+
+<table align="center" width="90%" border="0">
+  <tr>
+    <td width="50%" align="center" valign="middle">
+      <!---->
+    </td>
+    <td width="50%" align="center" valign="middle">
+      <img
+        <em>✏️ Say this in your own words.</em>
+        width="100%"
+        alt="Zaky Ryan GitHub Streak"
+      />
+    </td>
+  </tr>
+</table>
+
+<br/>
+
+<p align="center">
+  <!---->✏️ Say this in your own words.</em>
+  />
+</p>
+
+<br/>
+
+<p align="center">
+  <img
+    width="48%"
+    src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=jajakiman&theme=nightowl"
+    <em>✏️ Say this in your own words.</em>
+  />
+  &nbsp;
+  <img
+    width="48%"
+    <em>✏️ Say this in your own words.</em>
+    <em>✏️ Say this in your own words.</em>
+  />
+</p>
+
+<br/>
+
+<p align="center">
+  <!---->✏️ Say this in your own words.</em>
+    width="100%"
+  />
+</p>
+
+<br/>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Joined%20GitHub-July%2018%2C%202025-011627?style=flat-square&logo=github&logoColor=7fdbca&labelColor=0b2942&color=011627" alt="Joined GitHub July 18, 2025" />
+</p>
+
+---
+
+<h2 align="center">🏆 Achievements & Highlights</h2>
+
+<!-- ACHIEVEMENTS:START -->
+<p align="center">
+  <a href="https://github.com/jajakiman?tab=achievements" target="_blank">
+    <img src="https://github.githubassets.com/assets/quickdraw-default--light-8f798b35341a.png" width="90" alt="Achievement: Quickdraw" title="Achievement: Quickdraw" />
+  </a>
+  &nbsp;
+  <a href="https://github.com/jajakiman?tab=achievements" target="_blank">
+    <img src="https://github.githubassets.com/assets/yolo-default-be0bbff04951.png" width="90" alt="Achievement: YOLO" title="Achievement: YOLO" />
+  </a>
+</p>
+<!-- ACHIEVEMENTS:END -->
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Developer%20Program-Member-0969DA?style=flat-square&logo=github&logoColor=white" alt="Developer Program Member" />
+  &nbsp;&nbsp;
+  <img src="https://img.shields.io/badge/GitHub-PRO-8957E5?style=flat-square&logo=github&logoColor=white" alt="GitHub PRO" />
+</p>
+
+---
+
+<h2 align="center">🚀 Featured Projects</h2>
+
+<!-- PROJECTS:START -->
+<div align="center">
+
+| 🚀 Project | 📖 Description |
+| :--- | :--- |
+| **[YearCraft](https://github.com/jajakiman?tab=repositories)** | No description provided. |
+| **[FableBox](https://github.com/jajakiman?tab=repositories)** | Fable Box is a private digital family memory platform designed to preserve, organize, and revisit cherished moments from weddings, birthdays, anniversaries, festivals, and family gatherings. Built with React, Node.js, MongoDB, and cloud storage to keep family memories accessible across generations. |
+| **[Academic-Registration-Portal-Y24](https://github.com/jajakiman?tab=repositories)** | Academic registration portal for KLEF Y24 (CSE-2) students and administrators. Supports cluster allocation, bucket-based course selection, faculty preference ranking, faculty directory lookup, student profile and password management, and centralized administrative oversight. |
+| **[G-Bhaanu](https://github.com/jajakiman?tab=repositories)** | No description provided. |
+| **[Zyndex](https://github.com/jajakiman?tab=repositories)** | No description provided. |
+
+</div>
+<!-- PROJECTS:END -->
+
+---
+
+<h2 align="center">🛠️ Languages & Tools</h2>
+
+<div align="center">
+
+<h3 align="center">💻 Programming Languages</h3>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="JavaScript" width="48" height="48" />
+  &nbsp;&nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="TypeScript" width="48" height="48" />
+  &nbsp;&nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="48" height="48" />
+  &nbsp;&nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="Java" width="48" height="48" />
+  &nbsp;&nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="PHP" width="48" height="48" />
+</p>
+
+<h3 align="center">🎨 Frontend Development</h3>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="React" width="48" height="48" />
+  &nbsp;&nbsp;
+  <img src="https://skillicons.dev/icons?i=nextjs" alt="Next.js" width="48" height="48" />
+  &nbsp;&nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" alt="HTML5" width="48" height="48" />
+  &nbsp;&nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" alt="CSS3" width="48" height="48" />
+  &nbsp;&nbsp;
+  <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="Tailwind CSS" width="48" height="48" />
+  &nbsp;&nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-original.svg" alt="Bootstrap" width="48" height="48" />
+</p>
+
+<h3 align="center">⚙️ Backend Development & Frameworks</h3>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" alt="Node.js" width="48" height="48" />
+  &nbsp;&nbsp;
+  <img src="https://skillicons.dev/icons?i=express" alt="Express.js" width="48" height="48" />
+  &nbsp;&nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/spring/spring-original.svg" alt="Spring Boot" width="48" height="48" />
+</p>
+
+<h3 align="center">🗄️ Databases & Caching</h3>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" alt="MySQL" width="48" height="48" />
+  &nbsp;&nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" width="48" height="48" />
+  &nbsp;&nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg" alt="MongoDB" width="48" height="48" />
+  &nbsp;&nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original.svg" alt="Redis" width="48" height="48" />
+  &nbsp;&nbsp;
+  <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="SQLite" width="48" height="48" />
+</p>
+
+<h3 align="center">☁️ Cloud Platforms</h3>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/oracle/oracle-original.svg" alt="Oracle Cloud" width="48" height="48" />
+  &nbsp;&nbsp;
+  <img src="https://www.vectorlogo.zone/logos/amazon_aws/amazon_aws-icon.svg" alt="AWS" width="48" height="48" />
+  &nbsp;&nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/azure/azure-original.svg" alt="Microsoft Azure" width="48" height="48" />
+  &nbsp;&nbsp;
+  <img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="Google Cloud" width="48" height="48" />
+</p>
+
+<h3 align="center">🚀 DevOps & Infrastructure</h3>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="Docker" width="48" height="48" />
+  &nbsp;&nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/kubernetes/kubernetes-plain.svg" alt="Kubernetes" width="48" height="48" />
+  &nbsp;&nbsp;
+  <img src="https://www.vectorlogo.zone/logos/jenkins/jenkins-icon.svg" alt="Jenkins" width="48" height="48" />
+</p>
+
+<h3 align="center">🛠️ Developer Tools & Design</h3>
+<p align="center">
+  <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="Git" width="48" height="48" />
+  &nbsp;&nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vscode/vscode-original.svg" alt="VS Code" width="48" height="48" />
+  &nbsp;&nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/figma/figma-original.svg" alt="Figma" width="48" height="48" />
+  &nbsp;&nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postman/postman-original.svg" alt="Postman" width="48" height="48" />
+  &nbsp;&nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/webpack/webpack-original.svg" alt="Webpack" width="48" height="48" />
+  &nbsp;&nbsp;
+  <img src="https://www.vectorlogo.zone/logos/vitejsdev/vitejsdev-icon.svg" alt="Vite" width="48" height="48" />
+</p>
+
+</div>
+
+---
+
+<h2 align="center">🌐 Community & Leadership</h2>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/KLEF-ACM%20Student%20Chapter-0075FF?style=for-the-badge&logo=acm&logoColor=white" alt="KLEF ACM" />
+  &nbsp;
+  <img src="https://img.shields.io/badge/Role-Web%20Master-FF6C37?style=for-the-badge" alt="Role Web Master" />
+  &nbsp;
+  <img src="https://img.shields.io/badge/Community-Tech%20%26%20Open%20Source-2EA44F?style=for-the-badge" alt="Tech & Open Source" />
+</p>
+
+<table width="100%">
+  <tr>
+    <td width="33%" align="center">
+      <h3>🌐</h3>
+      <b>Digital Presence & Infrastructure</b>
+      <p><em>✏️ Say this in your own words.</em></p>
+    </td>
+    <td width="33%" align="center">
+      <h3>👥</h3>
+      <b>Mentorship & Collaboration</b>
+      <p><em>✏️ Say this in your own words.</em></p>
+    </td>
+    <td width="33%" align="center">
+      <h3>🚀</h3>
+      <b>Technical Initiatives</b>
+      <p><em>✏️ Say this in your own words.</em></p>
+    </td>
+  </tr>
+</table>
+
+---
+
+<h2 align="center">🔗 Connect With Me</h2>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/your-handle" target="_blank">
+    <img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/LinkedIN.svg" alt="LinkedIn" width="40" height="40" />
+  </a>
+  &nbsp;&nbsp;
+  <a href="mailto:you@example.com">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/7/7e/Gmail_icon_%282020%29.svg" alt="Email" width="40" height="40" />
+  </a>
+  &nbsp;&nbsp;
+  <a href="https://www.instagram.com/g_bhaanu_sai" target="_blank">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/e/e7/Instagram_logo_2016.svg" alt="Instagram" width="40" height="40" />
+  </a>
+</p>
+
+---
+
+<h2 align="center">🐍 Contribution Activity</h2>
+
+<p align="center">
+  <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=jajakiman"><img src="https://www.gitskins.com/api/section/heatmap?username=jajakiman&theme=github-dark&mode=dark" alt="GitHub Contribution Snake" width="100%" /></a>
+</p>
+
+---
+
+<p align="center">
+  <!---->
+</p>
+
+<h3 align="center">
+  <em>✏️ Say this in your own words.</em>
+</h3>
+
+<p align="center">
+  <sub>Designed & Developed by <a href="https://github.com/jajakiman">@jajakiman</a></sub>
+</p>
+
+<p align="center"><sub>Zaky Ryan · <a href="https://www.gitskins.com/readme-generator?template=community-builder-s-showcase-ptec">Builder&#39;s Showcase</a> template by <a href="https://www.gitskins.com/creators/BhaanuG">@BhaanuG</a> · generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=jajakiman">GitSkins</a></sub></p>
